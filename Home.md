@@ -1,6 +1,4 @@
-Salesforce Integration with Jquery
-----------------------------------------------
-We need to craete a new VF page and integrate Jquery Library in 2 ways:
+--We need to craete a new VF page and integrate Jquery Library in 2 ways:
 
 1. Use as below
    <apex:page>
@@ -13,7 +11,7 @@ $(document).ready(function(){
       </script>
    </apex:page>
 
-2. Download Jquery Library and create a Static resource and use as below
+-- Download Jquery Library and create a Static resource and use as below
 
    <apex:page >
      <apex:includeScript value="{!$Resource.JqueryLibrary}"/>
